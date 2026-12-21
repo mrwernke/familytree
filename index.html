@@ -1,5 +1,572 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Our Family Heritage</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f5f3ed;color:#263b32;font:16px system-ui,sans-serif}header{background:#203e33;color:#fff;padding:30px max(5vw,20px)}h1{font: bold 36px Georgia;margin:0 0 8px}header p{margin:0;color:#d6e1d8}nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px 5vw;background:white;border-bottom:1px solid #ddd}button,input,select{font:inherit;padding:9px 13px;border:1px solid #b9c5ba;border-radius:7px;background:white;color:inherit}button{cursor:pointer}button:hover,button.active{background:#dce8dc}main{padding:24px 5vw}h2,h3{font-family:Georgia} .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:20px}.stats{color:#637369;font-size:14px}.viewport{overflow:auto;background:white;border:1px solid #d9ded5;border-radius:12px;padding:24px;min-height:300px}.tree{display:flex;gap:40px;width:max-content;align-items:flex-start}.branch{display:flex;flex-direction:column;align-items:center;gap:0}.node{width:190px;min-height:76px;background:#edf3e9;border:1px solid #a8bba8;box-shadow:0 2px 4px #0001;text-align:center;font-weight:600}.node small{display:block;font-weight:400;color:#627064;margin-top:5px}.parents{display:flex;gap:18px;position:relative;padding-top:25px}.parents:before{content:'';position:absolute;top:0;left:50%;height:13px;border-left:1px solid #8b9c8c}.parents>.branch{position:relative}.parents>.branch:before{content:'';position:absolute;top:-13px;height:13px;left:50%;border-left:1px solid #8b9c8c}.parents:after{content:'';position:absolute;top:12px;left:25%;right:25%;border-top:1px solid #8b9c8c}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.person{text-align:left;padding:16px;min-height:85px}.person small{display:block;color:#68766b;margin-top:6px}dialog{border:1px solid #b8c8b9;border-radius:12px;width:min(650px,94vw);max-height:90vh;padding:24px;color:#263b32}dialog::backdrop{background:#12291e88}a{color:#286342}li{margin:8px 0}.close{float:right}.muted{color:#68766b}footer{padding:20px 5vw;color:#68766b;font-size:13px}@media print{nav,.toolbar,footer,dialog{display:none}.viewport{overflow:visible;border:0}.tree{zoom:.55}header{background:white;color:black}}
-</style></head><body><header><h1>Our Family Heritage</h1><p>Wernke · Ricke · Smith family history</p></header><nav id="nav"></nav><main><div class="toolbar" id="tools"></div><div id="content"></div></main><footer>Family research in progress · Imported memorial information is not independently verified.</footer><dialog id="profile"><button class="close" onclick="this.closest('dialog').close()">Close</button><div id="bio"></div></dialog><script src="data.js"></script><script>
-const D=window.FAMILY_DATA,P=Object.fromEntries(D.people.map(p=>[p.id,p]));let view='Tree',root=D.roots[0],depth=3,query='';const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const dates=p=>`${p.birth||'?'} – ${p.death||(p.living?'Present':'unknown')}`;const parents=id=>[...new Set(D.families.filter(f=>f.children.includes(id)).flatMap(f=>f.parents))];const relatives=id=>D.families.filter(f=>f.parents.includes(id));const btn=(id,cls='person')=>`<button class="${cls}" onclick="show('${id}')">${esc(P[id].name)}<small>${esc(dates(P[id]))}</small></button>`;function branch(id,d,seen=[]){if(seen.includes(id))return '';let ps=parents(id);return `<div class="branch">${btn(id,'node')}${d>0&&ps.length?`<div class="parents">${ps.map(p=>branch(p,d-1,[...seen,id])).join('')}</div>`:''}</div>`}function show(id){let p=P[id],ps=parents(id),fs=relatives(id),siblings=[...new Set(D.families.filter(f=>f.children.includes(id)).flatMap(f=>f.children))].filter(x=>x!==id);let links=ids=>ids.length?ids.map(x=>btn(x)).join(''):'<p class="muted">Not recorded</p>';$('bio').innerHTML=`<h2>${esc(p.name)}</h2><p>${esc(dates(p))}</p>${p.memorial?`<p><a target="_blank" rel="noopener" href="https://www.findagrave.com/memorial/${p.memorial}">Find a Grave memorial #${p.memorial}</a></p>`:''}<p>${esc(p.details||'Listed in the imported family research.')}</p><button onclick="root='${id}';view='Tree';$('profile').close();render()">Explore ancestors</button><h3>Parents</h3><div class="grid">${links(ps)}</div><h3>Listed siblings / half-siblings</h3><div class="grid">${links(siblings)}</div><h3>Partners and children</h3>${fs.length?fs.map(f=>`<p>${f.marriage?'Marriage: '+esc(f.marriage):''}</p><div class="grid">${links(f.parents.filter(x=>x!==id))}${f.children.map(x=>btn(x)).join('')}</div>`).join(''):'<p class="muted">Not recorded</p>'}`;if(!$('profile').open)$('profile').showModal()}
-function render(){ $('nav').innerHTML=['Tree','People','Timeline','Research'].map(v=>`<button class="${v===view?'active':''}" onclick="view='${v}';render()">${v}</button>`).join('');$('tools').innerHTML=`<span class="stats">${D.people.length} people · family records</span>`;let c=$('content');if(view==='Tree'){$('tools').innerHTML+=`<label>Starting person <select onchange="root=this.value;render()">${D.people.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(p=>`<option value="${p.id}" ${p.id===root?'selected':''}>${esc(p.name)}</option>`).join('')}</select></label><label>Ancestor levels <select onchange="depth=+this.value;render()">${[1,2,3,4,5,6,7,8,9].map(n=>`<option ${n===depth?'selected':''}>${n}</option>`).join('')}</select></label><button onclick="window.print()">Print</button>`;let roots=[root];c.innerHTML='<h2>Explore the family tree</h2><p class="muted">Click any person for details. Older generations extend downward. Scroll horizontally to explore.</p><div class="viewport"><div class="tree">'+roots.map(x=>branch(x,depth)).join('')+'</div></div><h3>Immediate family</h3><div class="grid">'+[...new Set([...parents(root),...D.families.filter(f=>f.children.includes(root)).flatMap(f=>f.children),...relatives(root).flatMap(f=>[...f.parents,...f.children])])].filter(x=>x!==root).map(x=>btn(x)).join('')+'</div>'}else if(view==='People'){$('tools').innerHTML+='<input id="search" placeholder="Search name or year" aria-label="Search people">';$('search').value=query;$('search').oninput=e=>{query=e.target.value;directory()};c.innerHTML='<h2>Family directory</h2><div id="directory" class="grid"></div>';directory()}else if(view==='Timeline'){c.innerHTML='<h2>Birth timeline</h2>'+D.people.filter(p=>p.birth).sort((a,b)=>year(a)-year(b)).map(p=>`<p><strong>${esc(p.birth)}</strong> · <a href="#" onclick="show('${p.id}');return false">${esc(p.name)}</a></p>`).join('')}else{c.innerHTML='<h2>Research notes</h2><ul>'+D.notes.map(n=>`<li>${esc(n)}</li>`).join('')+'</ul>'}}function year(p){return +(p.birth.match(/\d{4}/)||[0])[0]}function directory(){$('directory').innerHTML=D.people.filter(p=>(p.name+' '+dates(p)).toLowerCase().includes(query.toLowerCase())).sort((a,b)=>a.name.localeCompare(b.name)).map(p=>btn(p.id)).join('')||'<p>No matches.</p>'}render();</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wernke Family Heritage</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #f4f5f1;
+    color: #24382e;
+    font: 16px system-ui, sans-serif;
+}
+header {
+    background: #203e33;
+    color: white;
+    padding: 24px max(4vw, 16px);
+}
+h1 {
+    font: bold 32px Georgia, serif;
+    margin: 0 0 8px;
+}
+header p { margin: 0; color: #d6e1d8; }
+h2, h3 { font-family: Georgia, serif; }
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 4vw;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+button, input, select {
+    font: inherit;
+    padding: 9px 13px;
+    border: 1px solid #b9c5ba;
+    border-radius: 7px;
+    background: white;
+    color: inherit;
+}
+button { cursor: pointer; }
+button:hover, button.active { background: #dce8dc; }
+main {
+    max-width: 1120px;
+    margin: auto;
+    padding: 22px 20px;
+}
+.toolbar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.toolbar label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+select { max-width: 100%; min-width: 0; }
+.stats, .muted { color: #68766b; }
+.stats { font-size: 14px; }
+.viewport {
+    background: white;
+    border: 1px solid #d9ded5;
+    border-radius: 12px;
+    padding: 20px;
+}
+.tree { width: 100%; }
+.branch {
+    position: relative;
+    min-width: 0;
+}
+.node-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+.node {
+    flex: 1;
+    min-width: 0;
+    min-height: 64px;
+    text-align: left;
+    padding: 12px 15px;
+    font-weight: 600;
+    background: #f3f7f1;
+    border: 1px solid #a8bba8;
+    overflow-wrap: anywhere;
+}
+.node small {
+    display: block;
+    margin-top: 3px;
+    color: #627064;
+    font-weight: 400;
+}
+.focus-person {
+    font-size: 12px;
+    white-space: nowrap;
+    color: #42654d;
+    padding: 8px;
+}
+.parent-group {
+    margin: 7px 0 0 12px;
+    min-width: 0;
+}
+.parent-group summary {
+    cursor: pointer;
+    color: #41634b;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 7px 0;
+}
+.parents {
+    padding-left: 20px;
+    border-left: 2px solid #a8bba8;
+}
+.parents > .branch {
+    margin: 10px 0 14px;
+}
+.parents > .branch:before {
+    content: '';
+    position: absolute;
+    left: -20px;
+    top: 31px;
+    width: 20px;
+    border-top: 2px solid #a8bba8;
+}
+.end-note {
+    display: block;
+    font-size: 12px;
+    color: #78847a;
+    margin: 5px 0 5px 15px;
+}
+.tree > .branch > .node-row > .node {
+    background: #dce9da;
+    border-color: #7a9a7b;
+    font-size: 18px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(220px, 100%), 1fr)
+    );
+    gap: 12px;
+}
+.person {
+    text-align: left;
+    padding: 16px;
+    min-height: 85px;
+    overflow-wrap: anywhere;
+}
+.person small {
+    display: block;
+    color: #68766b;
+    margin-top: 6px;
+}
+dialog {
+    border: 1px solid #b8c8b9;
+    border-radius: 12px;
+    width: min(650px, 94vw);
+    max-height: 90vh;
+    padding: 24px;
+    color: #263b32;
+}
+dialog::backdrop { background: #12291e88; }
+.close { float: right; }
+a { color: #286342; }
+li { margin: 8px 0; }
+footer {
+    padding: 20px 5vw;
+    color: #68766b;
+    font-size: 13px;
+}
+button:focus-visible, summary:focus-visible {
+    outline: 2px solid #427653;
+    outline-offset: 3px;
+}
+@media (max-width: 600px) {
+    main { padding: 14px 8px; }
+    .viewport { padding: 10px; }
+    .parent-group { margin-left: 2px; }
+    .parents { padding-left: 9px; }
+    .parents > .branch:before {
+        left: -9px;
+        width: 9px;
+    }
+    .node { padding: 8px; font-size: 13px; }
+    .focus-person { font-size: 10px; padding: 5px; }
+    .node-row { gap: 4px; }
+    .toolbar select, .toolbar label { width: 100%; }
+}
+@media print {
+    nav, .toolbar, footer, dialog, .focus-person {
+        display: none;
+    }
+    .viewport { border: 0; padding: 0; }
+    .node-row { break-inside: avoid; }
+    header { background: white; color: black; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Wernke Family Heritage</h1>
+    <p>Wernke · Ricke · Smith family history</p>
+</header>
+
+<nav id="nav"></nav>
+
+<main>
+    <div class="toolbar" id="tools"></div>
+    <div id="content"></div>
+</main>
+
+<footer>
+    Family research in progress · Imported memorial information
+    is not independently verified.
+</footer>
+
+<dialog id="profile">
+    <button class="close"
+        onclick="this.closest('dialog').close()">Close</button>
+    <div id="bio"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script>
+
+const D = window.FAMILY_DATA;
+const P = Object.fromEntries(
+    D.people.map(p => [p.id, p])
+);
+
+let view = 'Tree';
+let root = D.roots[0];
+let depth = 2;
+let query = '';
+
+const $ = id => document.getElementById(id);
+
+const esc = s => String(s ?? '').replace(
+    /[&<>"']/g,
+    c => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+    }[c])
+);
+
+const dates = p =>
+    `${p.birth || '?'} – ${
+        p.death || (p.living ? 'Present' : 'unknown')
+    }`;
+
+const parents = id => [...new Set(
+    D.families
+        .filter(f => f.children.includes(id))
+        .flatMap(f => f.parents)
+)].filter(x => P[x]);
+
+const relatives = id =>
+    D.families.filter(f => f.parents.includes(id));
+
+const btn = (id, cls = 'person') => P[id] ? `
+    <button class="${cls}" onclick="show('${id}')">
+        ${esc(P[id].name)}
+        <small>${esc(dates(P[id]))}</small>
+    </button>
+` : '';
+
+function branch(id, d, seen = []) {
+    if (seen.includes(id) || !P[id]) return '';
+
+    const ps = parents(id).filter(
+        x => !seen.includes(x)
+    );
+
+    return `
+        <div class="branch" data-person="${esc(id)}">
+            <div class="node-row">
+                ${btn(id, 'node')}
+                <button class="focus-person"
+                    onclick="root='${id}';render()">
+                    Explore ↗
+                </button>
+            </div>
+
+            ${ps.length ? `
+                <details class="parent-group"
+                    ${d > 0 ? 'open' : ''}>
+                    <summary>
+                        ${ps.length === 1
+                            ? '1 recorded parent'
+                            : 'Parents (' + ps.length + ')'}
+                    </summary>
+                    <div class="parents">
+                        ${d > 0 ? ps.map(p =>
+                            branch(p, d - 1, [...seen, id])
+                        ).join('') : ''}
+                    </div>
+                </details>
+            ` : `
+                <span class="end-note">
+                    No parents recorded
+                </span>
+            `}
+        </div>
+    `;
+}
+
+function wireBranches() {
+    document.querySelectorAll('.parent-group')
+        .forEach(el => {
+            if (el.dataset.wired) return;
+            el.dataset.wired = '1';
+
+            el.addEventListener('toggle', () => {
+                if (!el.open) return;
+
+                const group = el.querySelector(
+                    ':scope > .parents'
+                );
+
+                if (group.children.length) return;
+
+                const id = el.parentElement.dataset.person;
+                const seen = [];
+
+                let node = el.parentElement;
+
+                while (node) {
+                    seen.push(node.dataset.person);
+                    node = node.parentElement.closest('.branch');
+                }
+
+                group.innerHTML = parents(id)
+                    .map(p => branch(p, 0, seen))
+                    .join('');
+
+                wireBranches();
+            });
+        });
+}
+
+function show(id) {
+    const p = P[id];
+    if (!p) return;
+
+    const ps = parents(id);
+    const fs = relatives(id);
+
+    const siblings = [...new Set(
+        D.families
+            .filter(f => f.children.includes(id))
+            .flatMap(f => f.children)
+    )].filter(x => x !== id && P[x]);
+
+    const links = ids => ids.length
+        ? ids.map(x => btn(x)).join('')
+        : '<p class="muted">Not recorded</p>';
+
+    $('bio').innerHTML = `
+        <h2>${esc(p.name)}</h2>
+        <p>${esc(dates(p))}</p>
+
+        ${p.memorial ? `
+            <p>
+                <a target="_blank" rel="noopener"
+                    href="https://www.findagrave.com/memorial/${p.memorial}">
+                    Find a Grave memorial #${p.memorial}
+                </a>
+            </p>
+        ` : ''}
+
+        <p>${esc(p.details ||
+            'Listed in the imported family research.')}</p>
+
+        <button onclick="
+            root='${id}';
+            view='Tree';
+            $('profile').close();
+            render();
+        ">Explore ancestors</button>
+
+        <h3>Parents</h3>
+        <div class="grid">${links(ps)}</div>
+
+        <h3>Siblings / Half-siblings</h3>
+        <div class="grid">${links(siblings)}</div>
+
+        <h3>Partners and children</h3>
+
+        ${fs.length ? fs.map(f => `
+            <p>${f.marriage
+                ? 'Marriage: ' + esc(f.marriage)
+                : ''}</p>
+
+            <div class="grid">
+                ${links(f.parents.filter(x => x !== id))}
+                ${f.children.map(x => btn(x)).join('')}
+            </div>
+        `).join('') : '<p class="muted">Not recorded</p>'}
+    `;
+
+    if (!$('profile').open) {
+        $('profile').showModal();
+    }
+}
+
+function render() {
+    $('nav').innerHTML =
+        ['Tree', 'People', 'Timeline', 'Research']
+        .map(v => `
+            <button class="${v === view ? 'active' : ''}"
+                onclick="view='${v}';render()">
+                ${v}
+            </button>
+        `).join('');
+
+    $('tools').innerHTML = `
+        <span class="stats">
+            ${D.people.length} people · Family records
+        </span>
+    `;
+
+    const c = $('content');
+
+    if (view === 'Tree') {
+        $('tools').innerHTML += `
+            <label>
+                Starting person
+                <select onchange="root=this.value;render()">
+                    ${D.people.slice()
+                        .sort((a,b) => a.name.localeCompare(b.name))
+                        .map(p => `
+                            <option value="${p.id}"
+                                ${p.id === root ? 'selected' : ''}>
+                                ${esc(p.name)}
+                            </option>
+                        `).join('')}
+                </select>
+            </label>
+
+            <label>
+                Open generations
+                <select onchange="depth=+this.value;render()">
+                    ${[1,2,3,4,5,6,7,8,9].map(n => `
+                        <option ${n === depth ? 'selected' : ''}>
+                            ${n}
+                        </option>
+                    `).join('')}
+                </select>
+            </label>
+
+            <button onclick="
+                root=D.roots[0];depth=2;render()
+            ">Return to start</button>
+
+            <button onclick="
+                document.querySelectorAll('.parent-group')
+                    .forEach(x=>x.open=false)
+            ">Collapse all</button>
+
+            <button onclick="window.print()">Print</button>
+        `;
+
+        const immediate = [...new Set([
+            ...parents(root),
+            ...D.families
+                .filter(f => f.children.includes(root))
+                .flatMap(f => f.children),
+            ...relatives(root)
+                .flatMap(f => [...f.parents, ...f.children])
+        ])].filter(x => x !== root && P[x]);
+
+        c.innerHTML = `
+            <h2>Explore the family tree</h2>
+            <p class="muted">
+                Click a name for details. Expand Parents
+                to follow a branch, or select Explore
+                to change your starting person.
+            </p>
+
+            <div class="viewport">
+                <div class="tree">
+                    ${branch(root, depth)}
+                </div>
+            </div>
+
+            <h3>Immediate family</h3>
+            <div class="grid">
+                ${immediate.map(x => btn(x)).join('')}
+            </div>
+        `;
+
+        wireBranches();
+
+    } else if (view === 'People') {
+
+        $('tools').innerHTML += `
+            <input id="search"
+                placeholder="Search name or year"
+                aria-label="Search people">
+        `;
+
+        $('search').value = query;
+
+        $('search').oninput = e => {
+            query = e.target.value;
+            directory();
+        };
+
+        c.innerHTML = `
+            <h2>Family directory</h2>
+            <div id="directory" class="grid"></div>
+        `;
+
+        directory();
+
+    } else if (view === 'Timeline') {
+
+        c.innerHTML = '<h2>Birth timeline</h2>' +
+            D.people.filter(p => p.birth)
+                .sort((a,b) => year(a) - year(b))
+                .map(p => `
+                    <p>
+                        <strong>${esc(p.birth)}</strong> ·
+                        <a href="#"
+                            onclick="show('${p.id}');return false">
+                            ${esc(p.name)}
+                        </a>
+                    </p>
+                `).join('');
+
+    } else {
+
+        c.innerHTML = '<h2>Research notes</h2><ul>' +
+            (D.notes || []).map(n =>
+                `<li>${esc(n)}</li>`
+            ).join('') + '</ul>';
+
+    }
+}
+
+function year(p) {
+    return +(String(p.birth).match(/\d{4}/) || [0])[0];
+}
+
+function directory() {
+    $('directory').innerHTML = D.people
+        .filter(p =>
+            (p.name + ' ' + dates(p))
+                .toLowerCase()
+                .includes(query.toLowerCase())
+        )
+        .sort((a,b) => a.name.localeCompare(b.name))
+        .map(p => btn(p.id))
+        .join('') || '<p>No matches.</p>';
+}
+
+render();
+
+</script>
+</body>
+</html>
