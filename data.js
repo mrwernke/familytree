@@ -820,7 +820,9 @@ window.FAMILY_DATA = {
       "name": "Matthew Scott Wernke",
       "birth": "1977-08-17",
       "details": "Born in Kokomo, Indiana. Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "childNumber": 2,
+      "childCount": 3
     },
     {
       "id": "kelly-renea-wernke",
@@ -869,14 +871,38 @@ window.FAMILY_DATA = {
       "name": "Michael Patrick Wernke",
       "birth": "1945-03-17",
       "details": "Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "childNumber": 3,
+      "childCount": 5
     },
     {
       "id": "linda-sue-ricke-wernke",
       "name": "Linda Sue Ricke Wernke",
       "birth": "1946-08-19",
       "details": "Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "childNumber": 1,
+      "childCount": 3
+    },
+    {
+      "id": "michael-john-wernke",
+      "name": "Michael John Wernke",
+      "memorial": "28064672",
+      "childNumber": 2,
+      "childCount": 7
+    },
+    {
+      "id": "stella-bernice-wernke",
+      "name": "Stella Bernice Wernke",
+      "death": "2000-12-15"
+    },
+    {
+      "id": "john-wernke",
+      "name": "John Wernke"
+    },
+    {
+      "id": "anna-wernke",
+      "name": "Anna Wernke"
     }
   ],
   "families": [
@@ -1188,6 +1214,24 @@ window.FAMILY_DATA = {
         "linda-sue-ricke-wernke"
       ],
       "marriage": ""
+    },
+    {
+      "parents": [
+        "michael-john-wernke",
+        "stella-bernice-wernke"
+      ],
+      "children": [
+        "michael-patrick-wernke"
+      ]
+    },
+    {
+      "parents": [
+        "john-wernke",
+        "anna-wernke"
+      ],
+      "children": [
+        "michael-john-wernke"
+      ]
     }
   ],
   "roots": [
