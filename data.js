@@ -6,7 +6,10 @@ window.FAMILY_DATA = {
       "birth": "1922-05-07",
       "death": "1973-04-06",
       "memorial": "47709940",
-      "details": "Your active Find a Grave tab is currently on Howard Raymond Ricke (Memorial ID: 47709940), buried at Saint Louis Cemetery in Batesville, Indiana. If you'd like to keep building out the tree, which branch should we pull next—Anna Marie Smith Ricke to start the Smith line, or Sarah Bohanan Linville?"
+      "details": "Ensign US Navy WWII; died Indianapolis; Saint Louis Cemetery.",
+      "birthplace": "Greensburg, Indiana",
+      "childNumber": 1,
+      "childCount": 13
     },
     {
       "id": "anna-marie-smith-ricke",
@@ -21,7 +24,10 @@ window.FAMILY_DATA = {
       "birth": "1897-09-23",
       "death": "1962-04-18",
       "memorial": "24463874",
-      "details": "Luella Pearl Buell Ricke (26 Sep 1903 – 4 Dec 1989, aged 86) — b. Greensburg, Decatur County, IN; d. Illini Hospital, Silvis, Rock Island County, IL; buried at Saint Marys Cemetery, Greensburg, Decatur County, IN (GPS: 39.330053, -85.4753682). Married Leo Joseph Ricke on 8 Jun 1921."
+      "details": "Died Indianapolis; Saint Marys Cemetery.",
+      "birthplace": "Fowler, Indiana",
+      "childNumber": 7,
+      "childCount": 10
     },
     {
       "id": "luella-pearl-buell-ricke",
@@ -29,7 +35,10 @@ window.FAMILY_DATA = {
       "birth": "1903-09-26",
       "death": "1989-12-04",
       "memorial": "24463877",
-      "details": "Luella Pearl Buell Ricke (26 Sep 1903 – 4 Dec 1989, aged 86) — b. Greensburg, Decatur County, IN; d. Illini Hospital, Silvis, Rock Island County, IL; buried at Saint Marys Cemetery, Greensburg, Decatur County, IN (GPS: 39.330053, -85.4753682). Married Leo Joseph Ricke on 8 Jun 1921."
+      "details": "Died Silvis, Illinois; obituary confirms 13 children; Saint Marys Cemetery.",
+      "birthplace": "Greensburg, Indiana",
+      "childNumber": 4,
+      "childCount": 9
     },
     {
       "id": "william-gerhardt-ricke",
@@ -37,7 +46,10 @@ window.FAMILY_DATA = {
       "birth": "1856-02",
       "death": "1913-12-26",
       "memorial": "24463880",
-      "details": "William Gerhardt Ricke (Feb 1856 – 26 Dec 1913, aged 57) — b. Ironton, Lawrence County, OH; d. Greensburg, Decatur County, IN; buried at Saint Marys Cemetery, Greensburg, Decatur County, IN (GPS: 39.3297311, -85.47614). Note on memorial: \"Son of Francis 'Frank' (1828-1892) and Elizabeth (Boehning) Ricke (1826-1907) both born in Hannover, Hannover, Niedersachsen, Germany.\""
+      "details": "William Gerhardt Ricke (Feb 1856 – 26 Dec 1913, aged 57) — b. Ironton, Lawrence County, OH; d. Greensburg, Decatur County, IN; buried at Saint Marys Cemetery, Greensburg, Decatur County, IN (GPS: 39.3297311, -85.47614). Note on memorial: \"Son of Francis 'Frank' (1828-1892) and Elizabeth (Boehning) Ricke (1826-1907) both born in Hannover, Hannover, Niedersachsen, Germany.\"",
+      "birthplace": "Ironton, Ohio",
+      "childNumber": 2,
+      "childCount": 6
     },
     {
       "id": "catharine-welling-ricke",
@@ -45,7 +57,10 @@ window.FAMILY_DATA = {
       "birth": "1863-03-20",
       "death": "1955-11-23",
       "memorial": "24463869",
-      "details": "Catharine Welling Ricke (20 Mar 1863 – 23 Nov 1955, aged 92) — b. Franklin County, IN; d. Greensburg, Decatur County, IN; buried at Saint Marys Cemetery, Greensburg, Decatur County, IN (GPS: 39.3297565, -85.4761549). Note on memorial: \"Daughter of Vincent and Catherine (Dwenger) Welling.\""
+      "details": "Catharine Welling Ricke (20 Mar 1863 – 23 Nov 1955, aged 92) — b. Franklin County, IN; d. Greensburg, Decatur County, IN; buried at Saint Marys Cemetery, Greensburg, Decatur County, IN (GPS: 39.3297565, -85.4761549). Note on memorial: \"Daughter of Vincent and Catherine (Dwenger) Welling.\"",
+      "birthplace": "Franklin County, Indiana",
+      "childNumber": 1,
+      "childCount": 8
     },
     {
       "id": "oliver-orion-buell",
@@ -53,7 +68,10 @@ window.FAMILY_DATA = {
       "birth": "1875-08-09",
       "death": "1939-05-11",
       "memorial": "67887221",
-      "details": "Buell / Linville line: Oliver Orion Buell (1875–1939) & Bertha Elizabeth Linville Buell (2 Apr 1878 – 10 May 1948, aged 70) — b. Clarksburg, Decatur County, IN; d. Decatur County, IN; buried at South Park Cemetery, Greensburg, Decatur County, IN. Married Oliver Orion Buell on 27 May 1897 in Decatur County, IN."
+      "details": "Buell / Linville line: Oliver Orion Buell (1875–1939) & Bertha Elizabeth Linville Buell (2 Apr 1878 – 10 May 1948, aged 70) — b. Clarksburg, Decatur County, IN; d. Decatur County, IN; buried at South Park Cemetery, Greensburg, Decatur County, IN. Married Oliver Orion Buell on 27 May 1897 in Decatur County, IN.",
+      "birthplace": "Decatur County, Indiana",
+      "childNumber": 4,
+      "childCount": 4
     },
     {
       "id": "bertha-elizabeth-linville-buell",
@@ -85,7 +103,9 @@ window.FAMILY_DATA = {
       "birth": "1840-09-12",
       "death": "1891-11-16",
       "memorial": "47613254",
-      "details": "Welling line: Vincent John Welling (1840–1891) & Mary Catherine Dwenger Welling (30 Jul 1841 – 2 Dec 1916, aged 75) — b. Franklin County, IN; d. on the family farm near Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3849092, -85.246022). Inscription: Age 75 Y 4 M 2 D. Married: 15 May 1862 in Franklin County, IN."
+      "details": "Welling line: Vincent John Welling (1840–1891) & Mary Catherine Dwenger Welling (30 Jul 1841 – 2 Dec 1916, aged 75) — b. Franklin County, IN; d. on the family farm near Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3849092, -85.246022). Inscription: Age 75 Y 4 M 2 D. Married: 15 May 1862 in Franklin County, IN.",
+      "childNumber": 1,
+      "childCount": 3
     },
     {
       "id": "mary-catherine-dwenger-welling",
@@ -93,7 +113,10 @@ window.FAMILY_DATA = {
       "birth": "1841-07-30",
       "death": "1916-12-02",
       "memorial": "47611287",
-      "details": "Welling line: Vincent John Welling (1840–1891) & Mary Catherine Dwenger Welling (30 Jul 1841 – 2 Dec 1916, aged 75) — b. Franklin County, IN; d. on the family farm near Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3849092, -85.246022). Inscription: Age 75 Y 4 M 2 D. Married: 15 May 1862 in Franklin County, IN."
+      "details": "Welling line: Vincent John Welling (1840–1891) & Mary Catherine Dwenger Welling (30 Jul 1841 – 2 Dec 1916, aged 75) — b. Franklin County, IN; d. on the family farm near Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3849092, -85.246022). Inscription: Age 75 Y 4 M 2 D. Married: 15 May 1862 in Franklin County, IN.",
+      "birthplace": "Franklin County, Indiana",
+      "childNumber": 2,
+      "childCount": 5
     },
     {
       "id": "caroline-griffin-buell",
@@ -101,7 +124,10 @@ window.FAMILY_DATA = {
       "birth": "1845-03-26",
       "death": "1911-03-18",
       "memorial": "24401030",
-      "details": "Griffin / Buell line: Caroline Griffin Buell (26 Mar 1845 – 18 Mar 1911, aged 65) — b. Pennsylvania; d. Jefferson County, IN; buried at Springhill Cemetery, Greensburg, Decatur County, IN."
+      "details": "Griffin / Buell line: Caroline Griffin Buell (26 Mar 1845 – 18 Mar 1911, aged 65) — b. Pennsylvania; d. Jefferson County, IN; buried at Springhill Cemetery, Greensburg, Decatur County, IN.",
+      "birthplace": "Pennsylvania",
+      "childNumber": 2,
+      "childCount": 11
     },
     {
       "id": "jesse-linville",
@@ -125,7 +151,8 @@ window.FAMILY_DATA = {
       "birth": "1805-06-27",
       "death": "1885-08-29",
       "memorial": "47616429",
-      "details": "Heinrich Herman \"Henry\" Welling (27 Jun 1805 – 29 Aug 1885, aged 80) — b. Germany; d. Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3846337, -85.2458631). Gravesite note: \"Same stone as his wife, Catherine Welling.\""
+      "details": "Heinrich Herman \"Henry\" Welling (27 Jun 1805 – 29 Aug 1885, aged 80) — b. Germany; d. Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3846337, -85.2458631). Gravesite note: \"Same stone as his wife, Catherine Welling.\"",
+      "birthplace": "Germany"
     },
     {
       "id": "catherine-niemert-welling",
@@ -140,7 +167,8 @@ window.FAMILY_DATA = {
       "birth": "1806-10-01",
       "death": "1876-04-29",
       "memorial": "47613308",
-      "details": "Dwenger line: Bernard Henry Dwenger (1806–1876) & Mary Ann Wilmering Dwenger (8 May 1808 – 16 Jul 1872, aged 64) — b. Niedersachsen, Germany; d. Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3845446, -85.246021). Bio note: married Bernard in Germany and emigrated via Baltimore in Jun 1836."
+      "details": "Dwenger line: Bernard Henry Dwenger (1806–1876) & Mary Ann Wilmering Dwenger (8 May 1808 – 16 Jul 1872, aged 64) — b. Niedersachsen, Germany; d. Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3845446, -85.246021). Bio note: married Bernard in Germany and emigrated via Baltimore in Jun 1836.",
+      "birthplace": "Ankum, Lower Saxony, Germany"
     },
     {
       "id": "mary-ann-wilmering-dwenger",
@@ -148,7 +176,8 @@ window.FAMILY_DATA = {
       "birth": "1808-05-08",
       "death": "1872-07-16",
       "memorial": "47612388",
-      "details": "Dwenger line: Bernard Henry Dwenger (1806–1876) & Mary Ann Wilmering Dwenger (8 May 1808 – 16 Jul 1872, aged 64) — b. Niedersachsen, Germany; d. Hamburg, Franklin County, IN; buried at Saint Annes Catholic Cemetery, Hamburg, Franklin County, IN (GPS: 39.3845446, -85.246021). Bio note: married Bernard in Germany and emigrated via Baltimore in Jun 1836."
+      "details": "Married in Germany; arrived Baltimore June 1836.",
+      "birthplace": "Lower Saxony, Germany"
     },
     {
       "id": "robert-griffin",
@@ -156,7 +185,8 @@ window.FAMILY_DATA = {
       "birth": "1823",
       "death": "1885",
       "memorial": "200974910",
-      "details": "Griffin line: Robert Griffin (1823–1885, aged 61–62) — b. Pennsylvania; d. Indiana; buried at Memorial Cemetery, Decatur County, IN. Bio notes he came to IN from PA around 1850 with his 1st wife (d. after 1855), then married Sarah Forrester in 1858 in Decatur County, IN."
+      "details": "Moved to Indiana around 1850; first wife unknown; second wife Sarah Forrester, married 1858; at least 11 children.",
+      "birthplace": "Pennsylvania"
     },
     {
       "id": "john-linville-v",
@@ -822,49 +852,59 @@ window.FAMILY_DATA = {
       "details": "Born in Kokomo, Indiana. Source: family information supplied by Matthew Wernke.",
       "living": true,
       "childNumber": 2,
-      "childCount": 3
+      "childCount": 3,
+      "birthplace": "Kokomo, Indiana"
     },
     {
       "id": "kelly-renea-wernke",
-      "name": "Kelly Renea Wernke",
+      "name": "Kelly Renea Bradburn Wernke",
       "birth": "1978-04-17",
       "details": "Born in Kokomo, Indiana. Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "maidenName": "Kelly Renea Bradburn",
+      "birthplace": "Kokomo, Indiana",
+      "childNumber": 1,
+      "childCount": 2
     },
     {
       "id": "meagan-nicole-wernke",
       "name": "Meagan Nicole Wernke",
       "birth": "2003-06-27",
       "details": "Born in Indianapolis, Indiana. Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "birthplace": "Indianapolis, Indiana"
     },
     {
       "id": "katie-gabrielle-wernke",
       "name": "Katie Gabrielle Wernke",
       "birth": "2006-08-16",
       "details": "Born in Indianapolis, Indiana. Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "birthplace": "Indianapolis, Indiana"
     },
     {
       "id": "mason-scott-wernke",
       "name": "Mason Scott Wernke",
       "birth": "2010-04-09",
       "details": "Born in Indianapolis, Indiana. Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "birthplace": "Indianapolis, Indiana"
     },
     {
       "id": "michael-howard-wernke",
       "name": "Michael Howard Wernke",
       "birth": "1975-12-12",
       "details": "Born in Kokomo, Indiana. Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "birthplace": "Kokomo, Indiana"
     },
     {
       "id": "steven-brett-wernke",
       "name": "Steven Brett Wernke",
       "birth": "1980-08-30",
       "details": "Born in Kokomo, Indiana. Source: family information supplied by Matthew Wernke.",
-      "living": true
+      "living": true,
+      "birthplace": "Kokomo, Indiana"
     },
     {
       "id": "michael-patrick-wernke",
@@ -889,31 +929,564 @@ window.FAMILY_DATA = {
       "name": "Michael John Wernke",
       "memorial": "28064672",
       "childNumber": 2,
-      "childCount": 7
+      "childCount": 5,
+      "birth": "1913-03-01",
+      "death": "2001-04-02",
+      "birthplace": "Batesville, Indiana",
+      "details": "Veteran; Saint Louis Cemetery. Memorial incorrectly links John Henry as father; user confirmed Harry and Anna."
     },
     {
       "id": "stella-bernice-wernke",
-      "name": "Stella Bernice Wernke",
-      "death": "2000-12-15"
-    },
-    {
-      "id": "john-wernke",
-      "name": "John Wernke"
+      "name": "Stella Bernice Flodder Wernke",
+      "death": "2000-12-15",
+      "birth": "1921-04-16",
+      "memorial": "28064688",
+      "birthplace": "Batesville, Indiana",
+      "details": "Saint Louis Cemetery.",
+      "childNumber": 6,
+      "childCount": 9
     },
     {
       "id": "anna-wernke",
-      "name": "Anna Wernke"
+      "name": "Anna Mary Brickner Wernke",
+      "birth": "1889-05-07",
+      "death": "1969-06-03",
+      "memorial": "224890154",
+      "birthplace": "Indiana",
+      "details": "Death: Batesville; Saint Louis Cemetery.",
+      "childNumber": 7,
+      "childCount": 7
+    },
+    {
+      "id": "harry-john-wernke",
+      "name": "Harry John Wernke",
+      "birth": "1886-11-02",
+      "death": "1943-05-24",
+      "memorial": "224890250",
+      "birthplace": "Batesville, Indiana",
+      "details": "Also Henry John Wernke / Hary J Warnke; Saint Louis Cemetery. Marriage record and Rita obituary support parentage.",
+      "childNumber": 3,
+      "childCount": 5
+    },
+    {
+      "id": "marie-miller",
+      "name": "Marie Elizabeth Wernke Miller",
+      "birth": "1911",
+      "death": "1999",
+      "childNumber": 1,
+      "childCount": 5
+    },
+    {
+      "id": "martha-robbins",
+      "name": "Martha C. Wernke Robbins",
+      "birth": "1915",
+      "death": "1987",
+      "childNumber": 3,
+      "childCount": 5
+    },
+    {
+      "id": "raymond-wernke",
+      "name": "Raymond I. Wernke",
+      "birth": "1920",
+      "death": "1990",
+      "childNumber": 4,
+      "childCount": 5
+    },
+    {
+      "id": "rita-ertel",
+      "name": "Rita Marie Wernke Ertel",
+      "birth": "1924-06-10",
+      "death": "2007-02-16",
+      "childNumber": 5,
+      "childCount": 5
+    },
+    {
+      "id": "john-henry-wernke",
+      "name": "John Henry Wernke",
+      "birth": "1890-07-31",
+      "death": "1960-02-22",
+      "memorial": "224889667",
+      "birthplace": "Morris, Indiana",
+      "details": "Veteran; Saint Louis Cemetery.",
+      "childNumber": 4,
+      "childCount": 5
+    },
+    {
+      "id": "ethel-schultz",
+      "name": "Ethel Louise Schultz Wernke",
+      "birth": "1889",
+      "death": "1950"
+    },
+    {
+      "id": "thelma-moenter",
+      "name": "Thelma June Wernke Moenter",
+      "birth": "1922-06-08",
+      "death": "2013-01-26"
+    },
+    {
+      "id": "geraldine-kaiser",
+      "name": "Geraldine Cora Wernke Kaiser",
+      "birth": "1925",
+      "death": "1983"
+    },
+    {
+      "id": "john-wernke-jr",
+      "name": "John Henry Wernke Jr.",
+      "birth": "1857-11-20",
+      "death": "1931-03-17",
+      "memorial": "190659171",
+      "birthplace": "Oldenburg, Indiana",
+      "details": "Died Cincinnati; Saint Louis Cemetery.",
+      "childNumber": 2,
+      "childCount": 3
+    },
+    {
+      "id": "barbara-andres",
+      "name": "Barbara Margaret Andres Wernke",
+      "birth": "1859-06-03",
+      "death": "1925-12-27",
+      "memorial": "190659222",
+      "birthplace": "Indiana",
+      "details": "Saint Louis Cemetery."
+    },
+    {
+      "id": "charles-wernke",
+      "name": "Charles Jerome Wernke",
+      "birth": "1883",
+      "death": "1943",
+      "childNumber": 1,
+      "childCount": 5
+    },
+    {
+      "id": "michael-peter-wernke",
+      "name": "Michael Peter Wernke",
+      "birth": "1885",
+      "death": "1958",
+      "childNumber": 2,
+      "childCount": 5
+    },
+    {
+      "id": "george-wernke",
+      "name": "George Jacob Wernke",
+      "birth": "1898",
+      "death": "1947",
+      "childNumber": 5,
+      "childCount": 5
+    },
+    {
+      "id": "john-wernke-sr",
+      "name": "John Henry Wernke Sr.",
+      "birth": "1827-04-27",
+      "death": "1909-11-26",
+      "memorial": "190650255",
+      "birthplace": "Germany",
+      "details": "Saint Anthonys Cemetery, Morris."
+    },
+    {
+      "id": "gertrude-wiffelkoft",
+      "name": "Gertrude Wiffelkoft Wernke",
+      "birth": "1827-03-11",
+      "death": "1893-06-02",
+      "memorial": "208968747",
+      "birthplace": "Germany",
+      "details": "Stone: Widdelkoft, Ginsterten near Münster (spelling uncertain)."
+    },
+    {
+      "id": "anna-woerdeman",
+      "name": "Anna Mary Wernke Woerdeman",
+      "birth": "1856",
+      "death": "1923",
+      "childNumber": 1,
+      "childCount": 3
+    },
+    {
+      "id": "bernard-wernke",
+      "name": "Bernard Joseph Wernke",
+      "birth": "1862",
+      "death": "1937",
+      "childNumber": 3,
+      "childCount": 3
+    },
+    {
+      "id": "elizabeth-freihage",
+      "name": "Elizabeth Freihage Thoman Wernke",
+      "birth": "1843",
+      "death": "1916"
+    },
+    {
+      "id": "john-brickner",
+      "name": "John Brickner",
+      "birth": "1842-03-29",
+      "death": "1909-03-13",
+      "memorial": "47614383",
+      "birthplace": "Germany",
+      "details": "Saint Annes Cemetery, Hamburg."
+    },
+    {
+      "id": "elizabeth-gigrich",
+      "name": "Elizabeth Gigrich Brickner",
+      "birth": "1851-05-31",
+      "death": "1927-03-10",
+      "memorial": "47614388",
+      "birthplace": "Germany",
+      "details": "Stone says born at sea; birthplace disputed. Saint Annes Cemetery.",
+      "childNumber": 1,
+      "childCount": 6
+    },
+    {
+      "id": "john-ignatius-brickner",
+      "name": "John Ignatius Brickner",
+      "birth": "1869",
+      "death": "1960",
+      "childNumber": 1,
+      "childCount": 7
+    },
+    {
+      "id": "henry-brickner",
+      "name": "Henry Brickner",
+      "birth": "1871",
+      "death": "1936",
+      "childNumber": 2,
+      "childCount": 7
+    },
+    {
+      "id": "elizabeth-seibel",
+      "name": "Elizabeth Gertrude Brickner Seibel",
+      "birth": "1875",
+      "death": "1950",
+      "childNumber": 3,
+      "childCount": 7
+    },
+    {
+      "id": "frank-brickner",
+      "name": "Frank Brickner",
+      "birth": "1877",
+      "death": "1964",
+      "childNumber": 4,
+      "childCount": 7
+    },
+    {
+      "id": "adam-brickner",
+      "name": "Adam Brickner",
+      "birth": "1880",
+      "death": "1962",
+      "childNumber": 5,
+      "childCount": 7
+    },
+    {
+      "id": "ignatius-brickner",
+      "name": "Ignatius Brickner",
+      "birth": "1882",
+      "death": "1882",
+      "childNumber": 6,
+      "childCount": 7
+    },
+    {
+      "id": "ignatz-gigerich",
+      "name": "Ignatz Gigerich",
+      "birth": "1824-12-12",
+      "death": "1916-05-14",
+      "memorial": "47616717",
+      "birthplace": "Germany",
+      "details": "Saint Annes Cemetery."
+    },
+    {
+      "id": "gertrude-schnabel",
+      "name": "Gertrude Schnabel Gigrich",
+      "birth": "1825-09-01",
+      "death": "1899-07-29",
+      "memorial": "205503317",
+      "birthplace": "Germany",
+      "details": "Saint Annes Cemetery."
+    },
+    {
+      "id": "henry-giegerich",
+      "name": "Henry Aegidius Giegerich",
+      "birth": "1854",
+      "death": "1860",
+      "childNumber": 2,
+      "childCount": 6
+    },
+    {
+      "id": "adam-gigrich",
+      "name": "Adam Gigrich",
+      "birth": "1856",
+      "death": "1936",
+      "childNumber": 3,
+      "childCount": 6
+    },
+    {
+      "id": "john-gigrich",
+      "name": "John Gigrich",
+      "birth": "1858",
+      "death": "1938",
+      "childNumber": 4,
+      "childCount": 6
+    },
+    {
+      "id": "anna-gigrich",
+      "name": "Anna Gertrude Gigrich",
+      "birth": "1868",
+      "death": "1956",
+      "childNumber": 5,
+      "childCount": 6
+    },
+    {
+      "id": "catherine-gigrich",
+      "name": "Catherine Gigrich",
+      "birth": "1870",
+      "death": "1957",
+      "childNumber": 6,
+      "childCount": 6
+    },
+    {
+      "id": "edward-flodder",
+      "name": "Edward August Flodder",
+      "birth": "1884-07-17",
+      "death": "1978-06-02",
+      "memorial": "29097490",
+      "birthplace": "Franklin County, Indiana",
+      "details": "Saint Johns Cemetery, Huntersville.",
+      "childNumber": 2,
+      "childCount": 6
+    },
+    {
+      "id": "hattie-wachsmann",
+      "name": "Henrietta Mary Wachsmann Flodder",
+      "birth": "1884-10-30",
+      "death": "1961-10-21",
+      "memorial": "29097559",
+      "birthplace": "Franklin County, Indiana",
+      "details": "Hattie; Saint Johns Cemetery."
+    },
+    {
+      "id": "arthur-flodder",
+      "name": "Arthur Frank Flodder",
+      "birth": "1912",
+      "death": "2003"
+    },
+    {
+      "id": "gertrude-laws",
+      "name": "Gertrude Marie Flodder Laws",
+      "birth": "1913",
+      "death": "2002"
+    },
+    {
+      "id": "frederich-flodder",
+      "name": "Frederich Henry Flodder",
+      "birth": "1915",
+      "death": "1915"
+    },
+    {
+      "id": "richard-flodder",
+      "name": "Richard Harry Flodder",
+      "birth": "1916",
+      "death": "2006"
+    },
+    {
+      "id": "elvena-narwold",
+      "name": "Elvena Elizabeth Flodder Narwold",
+      "birth": "1919",
+      "death": "1998"
+    },
+    {
+      "id": "erna-paul",
+      "name": "Erna Rose Flodder Paul",
+      "birth": "1922",
+      "death": "1947"
+    },
+    {
+      "id": "alma-flodder",
+      "name": "Alma Henrietta Flodder",
+      "birth": "1926",
+      "death": "1927"
+    },
+    {
+      "id": "ruth-wissel",
+      "name": "Ruth Flodder Wissel",
+      "details": "Living per user; birth date unknown.",
+      "living": true
+    },
+    {
+      "id": "francis-flodder",
+      "name": "Francis J. Flodder",
+      "birth": "1856-05-03",
+      "death": "1928-01-01",
+      "memorial": "92270920",
+      "birthplace": "Cincinnati, Ohio",
+      "details": "Frank; Holy Family Cemetery. Alternate birth date 5/29/1856 in county history.",
+      "childNumber": 2,
+      "childCount": 5
+    },
+    {
+      "id": "maria-fette",
+      "name": "Maria A. Fette Flodder",
+      "birth": "1855-11-26",
+      "death": "1928-08-26",
+      "memorial": "92270981",
+      "birthplace": "Oldenburg, Indiana",
+      "details": "Holy Family Cemetery."
+    },
+    {
+      "id": "harry-flodder",
+      "name": "Harry Flodder",
+      "birth": "1880",
+      "death": "1962",
+      "childNumber": 1,
+      "childCount": 6
+    },
+    {
+      "id": "bernard-flodder",
+      "name": "Bernard F. Flodder",
+      "birth": "1886",
+      "death": "1924",
+      "childNumber": 3,
+      "childCount": 6
+    },
+    {
+      "id": "agnes-flodder",
+      "name": "Agnes Gertrude Flodder",
+      "birth": "1888",
+      "death": "1905",
+      "childNumber": 4,
+      "childCount": 6
+    },
+    {
+      "id": "norma-merchen",
+      "name": "Norma S. Flodder Merchen",
+      "birth": "1892",
+      "death": "1957",
+      "childNumber": 5,
+      "childCount": 6
+    },
+    {
+      "id": "leo-flodder",
+      "name": "Leo F. Flodder",
+      "birth": "1897-07-01",
+      "childNumber": 6,
+      "childCount": 6
+    },
+    {
+      "id": "frederich-wachsmann",
+      "name": "Frederich Wachsmann",
+      "birth": "1839-12-21",
+      "death": "1912-03-24",
+      "memorial": "29075237",
+      "birthplace": "Germany",
+      "details": "Veteran; Saint Johns Cemetery."
+    },
+    {
+      "id": "sophie-halhe",
+      "name": "Sophie Maria Halhe Wachsmann",
+      "birth": "1851-04-01",
+      "death": "1904-02-13",
+      "memorial": "117778246",
+      "details": "Saint Johns Cemetery."
+    },
+    {
+      "id": "anton-fette",
+      "name": "Anton Fette",
+      "birth": "1808-09-14",
+      "death": "1857-10-30",
+      "memorial": "38084124",
+      "birthplace": "Löningen, Germany",
+      "details": "Holy Family Cemetery."
+    },
+    {
+      "id": "elizabeth-klaphache",
+      "name": "Elizabeth Klaphache Fette",
+      "birth": "1818-05",
+      "death": "1893-03-31",
+      "memorial": "83145082",
+      "details": "Holy Family Cemetery; alternate Klaphaka."
+    },
+    {
+      "id": "john-flodders",
+      "name": "John B. Flodders",
+      "birth": "1824",
+      "death": "1874-04-13",
+      "memorial": "94429649",
+      "birthplace": "Hanover, Germany",
+      "details": "Saint Stephen Cemetery, Fort Thomas, Kentucky; exact birth date disputed."
+    },
+    {
+      "id": "elisabeth-wielenberg",
+      "name": "Elisabeth Wielenberg Flodders",
+      "birth": "1823",
+      "death": "1878-09-10",
+      "memorial": "94429569",
+      "details": "Also Mary Elizabeth; Saint Stephen Cemetery; birth year uncertain."
+    },
+    {
+      "id": "mary-hackman",
+      "name": "Mary Agnes Flodder Hackman",
+      "birth": "1854",
+      "death": "1903",
+      "childNumber": 1,
+      "childCount": 5
+    },
+    {
+      "id": "margaret-dueber",
+      "name": "Margaret A. Flodder Dueber",
+      "birth": "1857",
+      "death": "1940",
+      "childNumber": 3,
+      "childCount": 5
+    },
+    {
+      "id": "ceam-flodders",
+      "name": "C. E. A. M. Flodders",
+      "birth": "1859",
+      "death": "1863",
+      "childNumber": 4,
+      "childCount": 5
+    },
+    {
+      "id": "henry-flodder",
+      "name": "Henry F. Flodder",
+      "birth": "1865",
+      "death": "1913",
+      "childNumber": 5,
+      "childCount": 5
+    },
+    {
+      "id": "benjamin-flodder",
+      "name": "Benjamin J. Flodder"
+    },
+    {
+      "id": "margien-wildeboer",
+      "name": "Margien L. Wildeboer"
+    },
+    {
+      "id": "elisabeth-wielenberg-sr",
+      "name": "Elisabeth Wielenberg",
+      "birth": "1801",
+      "death": "1862-12-01",
+      "memorial": "94429501",
+      "details": "Saint Stephen Cemetery."
+    },
+    {
+      "id": "mary-ricke-overman",
+      "name": "Mary Louise Ricke Overman",
+      "details": "Wife of Ray Overman; obituary confirms daughter of Leo and Luella; birth order unknown."
+    },
+    {
+      "id": "sarah-griffin",
+      "name": "Sarah Griffin",
+      "birth": "1849"
+    },
+    {
+      "id": "martha-griffin",
+      "name": "Martha Griffin",
+      "birth": "1853",
+      "details": "Twin of Jane; order unknown."
+    },
+    {
+      "id": "sarah-forrester",
+      "name": "Sarah Forrester Griffin"
     }
   ],
   "families": [
-    {
-      "parents": [
-        "howard-raymond-ricke",
-        "anna-marie-smith-ricke"
-      ],
-      "children": [],
-      "marriage": ""
-    },
     {
       "parents": [
         "leo-joseph-ricke",
@@ -931,7 +1504,8 @@ window.FAMILY_DATA = {
         "deloris-jean-ricke-robbins",
         "marilyn-jo-ricke-einhaus",
         "william-louis-ricke",
-        "steven-douglas-ricke"
+        "steven-douglas-ricke",
+        "mary-ricke-overman"
       ],
       "marriage": "1921-06-08"
     },
@@ -1066,15 +1640,13 @@ window.FAMILY_DATA = {
         "robert-griffin"
       ],
       "children": [
-        "caroline-griffin-buell",
         "william-griffin",
+        "caroline-griffin-buell",
         "john-griffin",
+        "sarah-griffin",
         "jane-griffin",
-        "oliver-griffin",
-        "mary-e-griffin-wilson",
-        "alfretta-griffin",
-        "hugh-griffin",
-        "oscar-griffin"
+        "martha-griffin",
+        "oliver-griffin"
       ],
       "marriage": ""
     },
@@ -1191,7 +1763,7 @@ window.FAMILY_DATA = {
         "katie-gabrielle-wernke",
         "mason-scott-wernke"
       ],
-      "marriage": ""
+      "marriage": "2000-06-17"
     },
     {
       "parents": [
@@ -1203,7 +1775,7 @@ window.FAMILY_DATA = {
         "matthew-scott-wernke",
         "steven-brett-wernke"
       ],
-      "marriage": ""
+      "marriage": "1969-06-14"
     },
     {
       "parents": [
@@ -1226,12 +1798,192 @@ window.FAMILY_DATA = {
     },
     {
       "parents": [
-        "john-wernke",
+        "harry-john-wernke",
         "anna-wernke"
       ],
       "children": [
-        "michael-john-wernke"
-      ]
+        "marie-miller",
+        "michael-john-wernke",
+        "martha-robbins",
+        "raymond-wernke",
+        "rita-ertel"
+      ],
+      "marriage": "1910-10-19"
+    },
+    {
+      "parents": [
+        "john-henry-wernke",
+        "ethel-schultz"
+      ],
+      "children": [
+        "thelma-moenter",
+        "geraldine-kaiser"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "john-wernke-jr",
+        "barbara-andres"
+      ],
+      "children": [
+        "charles-wernke",
+        "michael-peter-wernke",
+        "harry-john-wernke",
+        "john-henry-wernke",
+        "george-wernke"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "john-wernke-sr",
+        "gertrude-wiffelkoft"
+      ],
+      "children": [
+        "anna-woerdeman",
+        "john-wernke-jr",
+        "bernard-wernke"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "john-wernke-sr",
+        "elizabeth-freihage"
+      ],
+      "children": [],
+      "marriage": "1893"
+    },
+    {
+      "parents": [
+        "john-brickner",
+        "elizabeth-gigrich"
+      ],
+      "children": [
+        "john-ignatius-brickner",
+        "henry-brickner",
+        "elizabeth-seibel",
+        "frank-brickner",
+        "adam-brickner",
+        "ignatius-brickner",
+        "anna-wernke"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "ignatz-gigerich",
+        "gertrude-schnabel"
+      ],
+      "children": [
+        "elizabeth-gigrich",
+        "henry-giegerich",
+        "adam-gigrich",
+        "john-gigrich",
+        "anna-gigrich",
+        "catherine-gigrich"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "edward-flodder",
+        "hattie-wachsmann"
+      ],
+      "children": [
+        "arthur-flodder",
+        "gertrude-laws",
+        "frederich-flodder",
+        "richard-flodder",
+        "elvena-narwold",
+        "stella-bernice-wernke",
+        "erna-paul",
+        "alma-flodder",
+        "ruth-wissel"
+      ],
+      "marriage": "1910-07-29"
+    },
+    {
+      "parents": [
+        "francis-flodder",
+        "maria-fette"
+      ],
+      "children": [
+        "harry-flodder",
+        "edward-flodder",
+        "bernard-flodder",
+        "agnes-flodder",
+        "norma-merchen",
+        "leo-flodder"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "frederich-wachsmann",
+        "sophie-halhe"
+      ],
+      "children": [
+        "hattie-wachsmann"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "anton-fette",
+        "elizabeth-klaphache"
+      ],
+      "children": [
+        "maria-fette"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "john-flodders",
+        "elisabeth-wielenberg"
+      ],
+      "children": [
+        "mary-hackman",
+        "francis-flodder",
+        "margaret-dueber",
+        "ceam-flodders",
+        "henry-flodder"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "benjamin-flodder",
+        "margien-wildeboer"
+      ],
+      "children": [
+        "john-flodders"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "elisabeth-wielenberg-sr"
+      ],
+      "children": [
+        "elisabeth-wielenberg"
+      ],
+      "marriage": ""
+    },
+    {
+      "parents": [
+        "robert-griffin",
+        "sarah-forrester"
+      ],
+      "children": [
+        "mary-e-griffin-wilson",
+        "alfretta-griffin",
+        "hugh-griffin",
+        "oscar-griffin"
+      ],
+      "marriage": "1858"
     }
   ],
   "roots": [
@@ -1246,6 +1998,13 @@ window.FAMILY_DATA = {
     "Luella obituary mentions Mary Overman, not in memorial child list.",
     "Marion Linville birth 1840 follows reported father death in 1839; verify.",
     "Jacob Miller Jr immigration narrative conflicts with reported Pennsylvania birth; verify.",
-    "All records imported from Gemini research, not independently verified."
+    "All records imported from Gemini research, not independently verified.",
+    "Oliver/Bertha marriage date conflicts: existing 1897-05-27 vs later research 1897-09-01; verify.",
+    "Harry John and Anna are Michael John’s parents per user and Rita obituary; John Henry and Ethel are collateral branch.",
+    "Catherine Niemert maternity of Vincent not independently confirmed.",
+    "Ruth Wissel living per user; exact birth order unknown.",
+    "Robert Griffin first wife unknown; Sarah Forrester mother of last four children.",
+    "Barbara Andres possible parents Michael Andres and Elizabeth Andres are unverified; not linked.",
+    "Only one of five children of Michael John and Stella and one of three children of Howard and Anna are named in this database; other names not supplied in available records."
   ]
 };
