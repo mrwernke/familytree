@@ -14,9 +14,13 @@ window.FAMILY_DATA = {
     {
       "id": "anna-marie-smith-ricke",
       "name": "Anna Marie Smith Ricke",
-      "birth": "1923",
-      "death": "1980",
-      "details": "Your active Find a Grave tab is currently on Howard Raymond Ricke (Memorial ID: 47709940), buried at Saint Louis Cemetery in Batesville, Indiana. If you'd like to keep building out the tree, which branch should we pull next—Anna Marie Smith Ricke to start the Smith line, or Sarah Bohanan Linville?"
+      "birth": "1923-08-02",
+      "death": "1980-03-06",
+      "details": "Died Muncie, Indiana; Saint Louis Cemetery, Batesville.",
+      "memorial": "47709987",
+      "birthplace": "Klamath Falls, Oregon",
+      "childNumber": 2,
+      "childCount": 3
     },
     {
       "id": "leo-joseph-ricke",
@@ -135,7 +139,10 @@ window.FAMILY_DATA = {
       "birth": "1837-12-01",
       "death": "1888-03-26",
       "memorial": "54270539",
-      "details": "Linville / Bohanan line: Jesse Linville (1837–1888) & Sarah Bohanan Linville (27 Jul 1839 – 22 Sep 1912, aged 73) — b. Indiana; d. Decatur County, IN; buried at Springhill Cemetery, Greensburg, Decatur County, IN."
+      "details": "Springhill Cemetery, Greensburg. Raised by Luther Donnell Sr.; Presbyterian deacon; died of pneumonia following typhoid, per obituary.",
+      "birthplace": "Clarksburg, Indiana",
+      "childNumber": 2,
+      "childCount": 3
     },
     {
       "id": "sarah-bohanan-linville",
@@ -202,7 +209,10 @@ window.FAMILY_DATA = {
       "birth": "1804-04-01",
       "death": "1846",
       "memorial": "74753171",
-      "details": "Linville / Donnell line: John Linville V (1794–1839) & Nancy Barr Donnell Linville (1 Apr 1804 – 1846, aged 41–42) — b. Bourbon County, KY; d. Clarksburg, Decatur County, IN; buried at Clarksburg Cemetery, Clarksburg, Decatur County, IN."
+      "details": "Clarksburg Cemetery. Ten linked children in parents family; additional Margaret named in biography, birth order uncertain.",
+      "birthplace": "Bourbon County, Kentucky",
+      "childNumber": 6,
+      "childCount": 10
     },
     {
       "id": "richard-bohannon",
@@ -226,14 +236,19 @@ window.FAMILY_DATA = {
       "birth": "1765-06-11",
       "death": "1833-12",
       "memorial": "49443206",
-      "details": "Donnell / Barr line: Thomas Donnell V (11 Jun 1765 – Dec 1833, aged 68, Veteran) — b. Carlisle, Cumberland County, PA; d. Decatur County, IN; buried at Kingston Cemetery, Kingston, Decatur County, IN (GPS: 39.3787204, -85.390444). Bio notes frontier ranger service (ages 13–18) and Pennsylvania militia service. Spouse: Nancy Jean Barr Donnell (1771–1833)."
+      "details": "Kingston Cemetery. Revolutionary War frontier ranger and Pennsylvania militia private; 11 children named in biography including Margaret.",
+      "birthplace": "Carlisle, Pennsylvania",
+      "childNumber": 1,
+      "childCount": 4
     },
     {
       "id": "nancy-jean-barr-donnell",
       "name": "Nancy Jean Barr Donnell",
-      "birth": "1771",
-      "death": "1833",
-      "details": "Donnell / Barr line: Thomas Donnell V (11 Jun 1765 – Dec 1833, aged 68, Veteran) — b. Carlisle, Cumberland County, PA; d. Decatur County, IN; buried at Kingston Cemetery, Kingston, Decatur County, IN (GPS: 39.3787204, -85.390444). Bio notes frontier ranger service (ages 13–18) and Pennsylvania militia service. Spouse: Nancy Jean Barr Donnell (1771–1833)."
+      "birth": "1771-05-01",
+      "death": "1833-04",
+      "details": "Kingston Cemetery, Decatur County, Indiana. Father James Barr; maternity of Mary Wallace provisional.",
+      "memorial": "49443299",
+      "birthplace": "Carlisle, Pennsylvania"
     },
     {
       "id": "peter-miller",
@@ -257,7 +272,7 @@ window.FAMILY_DATA = {
       "birth": "1739",
       "death": "1784-09",
       "memorial": "205731901",
-      "details": "Donnell / Gibson line: James Donnell V (1739–1784) & Catherine Gibson Donnell (1743 – Sep 1784, aged 40–41) — b. Northern Ireland; d. Bourbon County, KY; burial details unknown (noted with James on the banks of the Licking River, Bourbon County, KY)."
+      "details": "Died September 1784; buried on banks of Licking River, Bourbon County, Kentucky with wife Catherine. Revolutionary War veteran per memorial; unit unknown."
     },
     {
       "id": "catherine-gibson-donnell",
@@ -265,7 +280,8 @@ window.FAMILY_DATA = {
       "birth": "1743",
       "death": "1784-09",
       "memorial": "205732042",
-      "details": "Donnell / Gibson line: James Donnell V (1739–1784) & Catherine Gibson Donnell (1743 – Sep 1784, aged 40–41) — b. Northern Ireland; d. Bourbon County, KY; burial details unknown (noted with James on the banks of the Licking River, Bourbon County, KY)."
+      "details": "Died September 1784, Bourbon County, Kentucky; buried with husband James on banks of Licking River; exact burial unknown.",
+      "birthplace": "Northern Ireland"
     },
     {
       "id": "jacob-miller-jr",
@@ -303,67 +319,89 @@ window.FAMILY_DATA = {
       "id": "paul-o-ricke",
       "name": "Paul O. Ricke",
       "birth": "1923",
-      "death": "2020"
+      "death": "2020",
+      "childNumber": 2,
+      "childCount": 13
     },
     {
       "id": "maurice-dale-ricke",
       "name": "Maurice Dale Ricke",
       "birth": "1925",
-      "death": "1926"
+      "death": "1926",
+      "childNumber": 3,
+      "childCount": 13
     },
     {
       "id": "elizabeth-ann-ricke-king",
       "name": "Elizabeth Ann Ricke King",
       "birth": "1926",
-      "death": "2006"
+      "death": "2006",
+      "childNumber": 4,
+      "childCount": 13
     },
     {
       "id": "lowell-eugene-ricke",
       "name": "Lowell \"Eugene\" Ricke",
       "birth": "1929",
-      "death": "2011"
+      "death": "2011",
+      "childNumber": 5,
+      "childCount": 13
     },
     {
       "id": "robert-lee-ricke",
       "name": "Robert Lee Ricke",
       "birth": "1931",
-      "death": "1980"
+      "death": "1980",
+      "childNumber": 7,
+      "childCount": 13
     },
     {
       "id": "john-richard-ricke",
       "name": "John Richard Ricke",
       "birth": "1933",
-      "death": "1933"
+      "death": "1933",
+      "childNumber": 8,
+      "childCount": 13
     },
     {
       "id": "lois-marie-ricke-ralston",
       "name": "Lois Marie Ricke Ralston",
       "birth": "1934",
-      "death": "1999"
+      "death": "1999",
+      "childNumber": 9,
+      "childCount": 13
     },
     {
       "id": "deloris-jean-ricke-robbins",
       "name": "Deloris Jean Ricke Robbins",
       "birth": "1936",
-      "death": "2010"
+      "death": "2010",
+      "childNumber": 10,
+      "childCount": 13
     },
     {
       "id": "marilyn-jo-ricke-einhaus",
       "name": "Marilyn Jo Ricke Einhaus",
       "birth": "1938",
-      "death": "2014"
+      "death": "2014",
+      "childNumber": 11,
+      "childCount": 13
     },
     {
       "id": "william-louis-ricke",
       "name": "William Louis Ricke",
       "birth": "1941",
-      "death": "1967"
+      "death": "1967",
+      "childNumber": 12,
+      "childCount": 13
     },
     {
       "id": "steven-douglas-ricke",
       "name": "Steven Douglas Ricke",
       "birth": "1943",
-      "death": "2017"
+      "death": "2017",
+      "childNumber": 13,
+      "childCount": 13
     },
     {
       "id": "clara-juletta-ricke",
@@ -1263,49 +1301,68 @@ window.FAMILY_DATA = {
       "id": "arthur-flodder",
       "name": "Arthur Frank Flodder",
       "birth": "1912",
-      "death": "2003"
+      "death": "2003",
+      "childNumber": 1,
+      "childCount": 9
     },
     {
       "id": "gertrude-laws",
       "name": "Gertrude Marie Flodder Laws",
       "birth": "1913",
-      "death": "2002"
+      "death": "2002",
+      "childNumber": 2,
+      "childCount": 9
     },
     {
       "id": "frederich-flodder",
       "name": "Frederich Henry Flodder",
       "birth": "1915",
-      "death": "1915"
+      "death": "1915",
+      "childNumber": 3,
+      "childCount": 9
     },
     {
       "id": "richard-flodder",
       "name": "Richard Harry Flodder",
       "birth": "1916",
-      "death": "2006"
+      "death": "2006",
+      "childNumber": 4,
+      "childCount": 9
     },
     {
       "id": "elvena-narwold",
       "name": "Elvena Elizabeth Flodder Narwold",
       "birth": "1919",
-      "death": "1998"
+      "death": "1998",
+      "childNumber": 5,
+      "childCount": 9
     },
     {
       "id": "erna-paul",
       "name": "Erna Rose Flodder Paul",
       "birth": "1922",
-      "death": "1947"
+      "death": "1947",
+      "childNumber": 7,
+      "childCount": 9
     },
     {
       "id": "alma-flodder",
       "name": "Alma Henrietta Flodder",
       "birth": "1926",
-      "death": "1927"
+      "death": "1927",
+      "childNumber": 9,
+      "childCount": 9
     },
     {
       "id": "ruth-wissel",
-      "name": "Ruth Flodder Wissel",
-      "details": "Living per user; birth date unknown.",
-      "living": true
+      "name": "Ruth V. Flodder Wissel",
+      "details": "Died in Richmond, Indiana. Buried July 21, 2008, Earlham Cemetery, section M, block 2A, lot 34/L3, grave 2. Birthplace not independently confirmed. Brother Richard’s obituary confirms sibling relationship. Sources: https://www.interment.net/data/us/in/wayne/earlham-cemetery/records-wic-wys.htm ; https://www.meyersfuneralhomes.com/obituaries/richard-flodder",
+      "living": false,
+      "maidenName": "Ruth V. Flodder",
+      "birth": "1924-08-31",
+      "death": "2008-07-17",
+      "childNumber": 8,
+      "childCount": 9
     },
     {
       "id": "francis-flodder",
@@ -1468,7 +1525,11 @@ window.FAMILY_DATA = {
     {
       "id": "mary-ricke-overman",
       "name": "Mary Louise Ricke Overman",
-      "details": "Wife of Ray Overman; obituary confirms daughter of Leo and Luella; birth order unknown."
+      "details": "Wife of Ray Overman; living age 96 per family in December 2026. Birth year inferred from age; not independently verified.",
+      "birth": "1930-05-01",
+      "living": true,
+      "childNumber": 6,
+      "childCount": 13
     },
     {
       "id": "sarah-griffin",
@@ -1484,6 +1545,347 @@ window.FAMILY_DATA = {
     {
       "id": "sarah-forrester",
       "name": "Sarah Forrester Griffin"
+    },
+    {
+      "id": "joseph-r-wissel",
+      "name": "Joseph R. Wissel",
+      "birth": "1919-06-11",
+      "death": "1996-11-24",
+      "living": false,
+      "details": "Died in Richmond, Indiana. Buried November 27, 1996, Earlham Cemetery, section M, block 2A, lot 34/L3, grave 1, adjacent to Ruth. Source: https://www.interment.net/data/us/in/wayne/earlham-cemetery/records-wic-wys.htm"
+    },
+    {
+      "id": "frank-louis-smith",
+      "name": "Frank Louis Smith",
+      "birth": "1883-09-06",
+      "death": "1952-05-02",
+      "memorial": "28968286",
+      "birthplace": "Indianapolis, Indiana",
+      "details": "First Methodist Episcopal Cemetery, Batesville; Old Section Row 3 Plot 21.",
+      "childNumber": 8,
+      "childCount": 9
+    },
+    {
+      "id": "louise-keller",
+      "name": "Louise Keller Smith",
+      "birth": "1884-12-25",
+      "death": "1965-11-14",
+      "memorial": "28968308",
+      "birthplace": "Ohio",
+      "details": "First Methodist Episcopal Cemetery, Batesville; Old Section Row 3 Plot 22."
+    },
+    {
+      "id": "frances-smith-yorn",
+      "name": "Frances A. Smith Yorn",
+      "birth": "1920",
+      "death": "2004",
+      "childNumber": 1,
+      "childCount": 3
+    },
+    {
+      "id": "george-smith",
+      "name": "George L. “Bud” Smith",
+      "birth": "1926",
+      "death": "1996",
+      "childNumber": 3,
+      "childCount": 3
+    },
+    {
+      "id": "adam-smith",
+      "name": "Adam Smith",
+      "birth": "1841-05-16",
+      "death": "1913-05-23",
+      "memorial": "46024672",
+      "birthplace": "Ripley County, Indiana",
+      "details": "Died Marion, Grant County; Crown Hill Cemetery, Section 37 Lot 808.",
+      "childNumber": 5,
+      "childCount": 7
+    },
+    {
+      "id": "barbara-runck",
+      "name": "Barbara Runck Smith",
+      "birth": "1845-11-19",
+      "death": "1944-03-09",
+      "memorial": "46025010",
+      "birthplace": "Baden-Württemberg, Germany",
+      "details": "Crown Hill Cemetery, Section 37 Lot 808.",
+      "childNumber": 5,
+      "childCount": 6
+    },
+    {
+      "id": "george-h-smith",
+      "name": "George H. Smith",
+      "birth": "1868",
+      "death": "1932"
+    },
+    {
+      "id": "katherine-smith-schleef",
+      "name": "Dr. Katherine Louise Smith Schleef",
+      "birth": "1873",
+      "death": "1972"
+    },
+    {
+      "id": "sadie-smith-lambert",
+      "name": "Sadie Amelia Smith Lambert",
+      "birth": "1875",
+      "death": "1974"
+    },
+    {
+      "id": "emma-smith-mielke",
+      "name": "Emma Flora Smith Mielke",
+      "birth": "1877",
+      "death": "1918"
+    },
+    {
+      "id": "ada-smith-whittington",
+      "name": "Ada Smith Whittington",
+      "birth": "1879",
+      "death": "1958"
+    },
+    {
+      "id": "mary-smith-crawford",
+      "name": "Dr. Mary Ada Smith Crawford",
+      "birth": "1879",
+      "death": "1976"
+    },
+    {
+      "id": "ida-smith-meeker",
+      "name": "Ida May Smith Meeker",
+      "birth": "1879",
+      "death": "1968"
+    },
+    {
+      "id": "oscar-adam-smith",
+      "name": "Oscar Adam Smith",
+      "birth": "1887",
+      "death": "1932"
+    },
+    {
+      "id": "adam-schmidt",
+      "name": "Adam Schmidt",
+      "birth": "1798-01-17",
+      "death": "1878-12-04",
+      "memorial": "67973211",
+      "details": "Saint Pauls Lutheran Cemetery, Franklin Township, Ripley County, Indiana."
+    },
+    {
+      "id": "florentine-buttleberger",
+      "name": "Florentine Buttleberger Schmidt",
+      "birth": "1800-01-13",
+      "death": "1880-10-29",
+      "memorial": "67973235",
+      "birthplace": "Hessen, Germany",
+      "details": "Saint Pauls Lutheran Cemetery, Ripley County, Indiana."
+    },
+    {
+      "id": "maria-schmidt-jungck",
+      "name": "Maria Louise Schmidt Jungck",
+      "birth": "1827",
+      "death": "1885",
+      "childNumber": 1,
+      "childCount": 7
+    },
+    {
+      "id": "henry-b-smith",
+      "name": "Henry B. Smith",
+      "birth": "1829",
+      "death": "1909",
+      "childNumber": 2,
+      "childCount": 7
+    },
+    {
+      "id": "mary-smith-schazer",
+      "name": "Mary Elizabeth Smith Schazer",
+      "birth": "1831",
+      "death": "1923",
+      "childNumber": 3,
+      "childCount": 7
+    },
+    {
+      "id": "jacob-smith",
+      "name": "Jacob Smith",
+      "birth": "1834",
+      "death": "1910",
+      "childNumber": 4,
+      "childCount": 7
+    },
+    {
+      "id": "florendine-smith-engel",
+      "name": "Florendine Lorinda Smith Engel",
+      "birth": "1844",
+      "death": "1925",
+      "childNumber": 6,
+      "childCount": 7
+    },
+    {
+      "id": "carolina-smith-weise",
+      "name": "Carolina Smith Weise",
+      "birth": "1846",
+      "death": "1930",
+      "childNumber": 7,
+      "childCount": 7
+    },
+    {
+      "id": "johann-jacob-runck",
+      "name": "Johann Jacob “John” Runck",
+      "birth": "1806-08-27",
+      "death": "1890-11-13",
+      "memorial": "46006934",
+      "birthplace": "Bavaria, Germany",
+      "details": "Crown Hill Cemetery; burial recorded 1898, possible reinterment unconfirmed."
+    },
+    {
+      "id": "katherine-kauthor",
+      "name": "Katherine Kauthor Runck",
+      "birth": "1807-05-25",
+      "death": "1898-02-10",
+      "memorial": "46006933",
+      "birthplace": "Bavaria, Germany",
+      "details": "Crown Hill Cemetery, Section 37 Lot 808."
+    },
+    {
+      "id": "mary-runck-egard",
+      "name": "Mary Anna Runck Egard",
+      "birth": "1829",
+      "death": "1912",
+      "childNumber": 1,
+      "childCount": 6
+    },
+    {
+      "id": "elizabeth-runck-singer",
+      "name": "Elizabeth Runck Singer",
+      "birth": "1834",
+      "death": "1916",
+      "childNumber": 2,
+      "childCount": 6
+    },
+    {
+      "id": "margaret-runck-yeager",
+      "name": "Margaret Runck Yeager",
+      "birth": "1838",
+      "death": "1925",
+      "childNumber": 3,
+      "childCount": 6
+    },
+    {
+      "id": "frederick-runck",
+      "name": "Frederick Valentine Runck Sr.",
+      "birth": "1843",
+      "death": "1930",
+      "childNumber": 4,
+      "childCount": 6
+    },
+    {
+      "id": "phillip-runck",
+      "name": "Phillip Runck",
+      "birth": "1849",
+      "death": "1935",
+      "childNumber": 6,
+      "childCount": 6
+    },
+    {
+      "id": "franz-keller",
+      "name": "Franz Keller",
+      "birth": "1848-04-30",
+      "death": "1926-06-01",
+      "memorial": "45929187",
+      "birthplace": "Germany",
+      "details": "Crown Hill Cemetery, Section 51 Lot 334."
+    },
+    {
+      "id": "emilie-keller",
+      "name": "Emilie Keller",
+      "birth": "1859",
+      "death": "1933",
+      "memorial": "45929180",
+      "details": "Crown Hill Cemetery, Section 51 Lot 334; maiden name unknown."
+    },
+    {
+      "id": "james-barr",
+      "name": "Lieutenant James Barr",
+      "birth": "1749",
+      "death": "1824-05-11",
+      "memorial": "37225646",
+      "birthplace": "West Conococheague Creek, Pennsylvania",
+      "details": "Fort Barr Cemetery plot 2. Revolutionary War lieutenant, Westmoreland Militia, 7th Company, 1st Battalion 1778–1783; Pennsylvania Assembly 1787–1790; judge and Kittanning commissioner. Memorial describes 1776 convention participation; exact body requires verification.",
+      "childNumber": 3,
+      "childCount": 4
+    },
+    {
+      "id": "mary-wallace",
+      "name": "Mary Wallace Barr",
+      "details": "Named as wife of James Barr and daughter of Richard Wallace in James Barr memorial 37225646. Maternity of Nancy Jean Barr provisional; no individual memorial located."
+    },
+    {
+      "id": "thomas-barr-jr",
+      "name": "Thomas Barr Jr.",
+      "birth": "1716",
+      "death": "1767",
+      "memorial": "37226015",
+      "birthplace": "Londonderry, Northern Ireland",
+      "details": "Died before October 26, 1767. Fort Barr Cemetery grave 6. Weaver; brother Robert Barr; land patent May 4, 1744 survey D36.180; Provincial Army June 4, 1746–October 31, 1747; Peters Township tax list 1751; cabin burned February 29, 1756; settled Derry Township 1767."
+    },
+    {
+      "id": "janet-hutchison",
+      "name": "Janet Hutchison Barr",
+      "details": "Also Hutchinson. Wife of Thomas Barr Jr.; named in his memorial and Isabella Barr Wilson biography. No individual memorial located."
+    },
+    {
+      "id": "richard-wallace",
+      "name": "Richard Wallace",
+      "details": "Father of Mary Wallace according to James Barr memorial. Built gristmill near Conemaugh and Fort Wallace stockade in 1774. Direct ancestral connection provisional; no individual memorial located."
+    },
+    {
+      "id": "isabella-barr-wilson",
+      "name": "Isabella Barr Wilson",
+      "birth": "1745",
+      "childNumber": 1,
+      "childCount": 4
+    },
+    {
+      "id": "robert-barr-son",
+      "name": "Robert Barr",
+      "birth": "1748",
+      "death": "1778",
+      "childNumber": 2,
+      "childCount": 4
+    },
+    {
+      "id": "alexander-barr",
+      "name": "Colonel Alexander Barr",
+      "birth": "1756",
+      "death": "1785",
+      "childNumber": 4,
+      "childCount": 4
+    },
+    {
+      "id": "elizabeth-donnell-donalson",
+      "name": "Elizabeth Donnell Donalson",
+      "birth": "1767",
+      "death": "1845",
+      "childNumber": 2,
+      "childCount": 4
+    },
+    {
+      "id": "samuel-addison-donnell",
+      "name": "Samuel Addison Donnell Sr.",
+      "birth": "1769",
+      "death": "1851",
+      "childNumber": 3,
+      "childCount": 4
+    },
+    {
+      "id": "james-donnell-1780",
+      "name": "James Donnell",
+      "birth": "1780",
+      "death": "1813",
+      "childNumber": 4,
+      "childCount": 4
+    },
+    {
+      "id": "margaret-donnell",
+      "name": "Margaret Donnell",
+      "details": "Named in parents biography; dates and birth order unknown."
     }
   ],
   "families": [
@@ -1498,14 +1900,14 @@ window.FAMILY_DATA = {
         "maurice-dale-ricke",
         "elizabeth-ann-ricke-king",
         "lowell-eugene-ricke",
+        "mary-ricke-overman",
         "robert-lee-ricke",
         "john-richard-ricke",
         "lois-marie-ricke-ralston",
         "deloris-jean-ricke-robbins",
         "marilyn-jo-ricke-einhaus",
         "william-louis-ricke",
-        "steven-douglas-ricke",
-        "mary-ricke-overman"
+        "steven-douglas-ricke"
       ],
       "marriage": "1921-06-08"
     },
@@ -1687,7 +2089,8 @@ window.FAMILY_DATA = {
         "thomas-donnell",
         "luther-addison-donnell",
         "eliza-jane-donnell-lewis",
-        "john-russell-donnell"
+        "john-russell-donnell",
+        "margaret-donnell"
       ],
       "marriage": ""
     },
@@ -1712,7 +2115,10 @@ window.FAMILY_DATA = {
         "catherine-gibson-donnell"
       ],
       "children": [
-        "thomas-donnell-v"
+        "thomas-donnell-v",
+        "elizabeth-donnell-donalson",
+        "samuel-addison-donnell",
+        "james-donnell-1780"
       ],
       "marriage": ""
     },
@@ -1779,15 +2185,6 @@ window.FAMILY_DATA = {
     },
     {
       "parents": [
-        "michael-john-wernke",
-        "stella-bernice-wernke"
-      ],
-      "children": [
-        "michael-patrick-wernke"
-      ]
-    },
-    {
-      "parents": [
         "howard-raymond-ricke",
         "anna-marie-smith-ricke"
       ],
@@ -1795,6 +2192,15 @@ window.FAMILY_DATA = {
         "linda-sue-ricke-wernke"
       ],
       "marriage": ""
+    },
+    {
+      "parents": [
+        "michael-john-wernke",
+        "stella-bernice-wernke"
+      ],
+      "children": [
+        "michael-patrick-wernke"
+      ]
     },
     {
       "parents": [
@@ -1899,8 +2305,8 @@ window.FAMILY_DATA = {
         "elvena-narwold",
         "stella-bernice-wernke",
         "erna-paul",
-        "alma-flodder",
-        "ruth-wissel"
+        "ruth-wissel",
+        "alma-flodder"
       ],
       "marriage": "1910-07-29"
     },
@@ -1984,27 +2390,130 @@ window.FAMILY_DATA = {
         "oscar-griffin"
       ],
       "marriage": "1858"
+    },
+    {
+      "parents": [
+        "joseph-r-wissel",
+        "ruth-wissel"
+      ],
+      "children": []
+    },
+    {
+      "parents": [
+        "frank-louis-smith",
+        "louise-keller"
+      ],
+      "children": [
+        "frances-smith-yorn",
+        "anna-marie-smith-ricke",
+        "george-smith"
+      ]
+    },
+    {
+      "parents": [
+        "adam-smith",
+        "barbara-runck"
+      ],
+      "children": [
+        "george-h-smith",
+        "katherine-smith-schleef",
+        "sadie-smith-lambert",
+        "emma-smith-mielke",
+        "ada-smith-whittington",
+        "mary-smith-crawford",
+        "ida-smith-meeker",
+        "oscar-adam-smith",
+        "frank-louis-smith"
+      ]
+    },
+    {
+      "parents": [
+        "adam-schmidt",
+        "florentine-buttleberger"
+      ],
+      "children": [
+        "maria-schmidt-jungck",
+        "henry-b-smith",
+        "mary-smith-schazer",
+        "jacob-smith",
+        "adam-smith",
+        "florendine-smith-engel",
+        "carolina-smith-weise"
+      ]
+    },
+    {
+      "parents": [
+        "johann-jacob-runck",
+        "katherine-kauthor"
+      ],
+      "children": [
+        "mary-runck-egard",
+        "elizabeth-runck-singer",
+        "margaret-runck-yeager",
+        "frederick-runck",
+        "barbara-runck",
+        "phillip-runck"
+      ]
+    },
+    {
+      "parents": [
+        "franz-keller",
+        "emilie-keller"
+      ],
+      "children": [
+        "louise-keller"
+      ]
+    },
+    {
+      "parents": [
+        "james-barr",
+        "mary-wallace"
+      ],
+      "children": [
+        "nancy-jean-barr-donnell"
+      ]
+    },
+    {
+      "parents": [
+        "thomas-barr-jr",
+        "janet-hutchison"
+      ],
+      "children": [
+        "isabella-barr-wilson",
+        "robert-barr-son",
+        "james-barr",
+        "alexander-barr"
+      ]
+    },
+    {
+      "parents": [
+        "richard-wallace"
+      ],
+      "children": [
+        "mary-wallace"
+      ]
     }
   ],
   "roots": [
     "matthew-scott-wernke"
   ],
   "notes": [
-    "Anna Marie Smith Ricke: parents not yet researched.",
     "Caroline Griffin: mother unknown; do not attach Sarah Forrester without evidence.",
     "Oliver Buell: father unknown.",
     "Mary Catherine Dwenger: birth year 1841 versus 1842 in mother’s bio.",
     "Henry Vincent and William Gerhard Welling both listed born 1864; verify.",
-    "Luella obituary mentions Mary Overman, not in memorial child list.",
     "Marion Linville birth 1840 follows reported father death in 1839; verify.",
     "Jacob Miller Jr immigration narrative conflicts with reported Pennsylvania birth; verify.",
     "All records imported from Gemini research, not independently verified.",
     "Oliver/Bertha marriage date conflicts: existing 1897-05-27 vs later research 1897-09-01; verify.",
     "Harry John and Anna are Michael John’s parents per user and Rita obituary; John Henry and Ethel are collateral branch.",
     "Catherine Niemert maternity of Vincent not independently confirmed.",
-    "Ruth Wissel living per user; exact birth order unknown.",
     "Robert Griffin first wife unknown; Sarah Forrester mother of last four children.",
     "Barbara Andres possible parents Michael Andres and Elizabeth Andres are unverified; not linked.",
-    "Only one of five children of Michael John and Stella and one of three children of Howard and Anna are named in this database; other names not supplied in available records."
+    "Only one of five children of Michael John and Stella and one of three children of Howard and Anna are named in this database; other names not supplied in available records.",
+    "Mary Wallace maternity of Nancy Jean Barr is provisional; Richard Wallace direct ancestry depends on it. Janet Hutchison identified in family memorial biographies. No individual memorials for these three.",
+    "Alexander Barr duplicate memorial entries treated as one person.",
+    "Smith sisters with birth year 1879 have uncertain relative birth order.",
+    "Mary Overman birth year inferred from reported age, not independently verified."
   ]
 };
