@@ -1779,6 +1779,15 @@ window.FAMILY_DATA = {
     },
     {
       "parents": [
+        "michael-john-wernke",
+        "stella-bernice-wernke"
+      ],
+      "children": [
+        "michael-patrick-wernke"
+      ]
+    },
+    {
+      "parents": [
         "howard-raymond-ricke",
         "anna-marie-smith-ricke"
       ],
@@ -1786,15 +1795,6 @@ window.FAMILY_DATA = {
         "linda-sue-ricke-wernke"
       ],
       "marriage": ""
-    },
-    {
-      "parents": [
-        "michael-john-wernke",
-        "stella-bernice-wernke"
-      ],
-      "children": [
-        "michael-patrick-wernke"
-      ]
     },
     {
       "parents": [
